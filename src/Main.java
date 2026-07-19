@@ -5,5 +5,7 @@ public class Main {
 
         DocumentReader textFileReader = new TextFileReader();
         System.out.println(textFileReader.read("belgeler/deneme.txt"));
+        System.out.println(textFileReader.read("belgeler/kutuphane.txt"));
+        System.out.println(textFileReader.read("belgeler/disiplin.txt"));
     }
 }
