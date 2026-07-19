@@ -2,7 +2,9 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-public class TextFileReader {
+public class TextFileReader implements DocumentReader {
+
+    @Override
     public Document read(String filePath){
        Path path = Path.of(filePath);
         String content= "";
