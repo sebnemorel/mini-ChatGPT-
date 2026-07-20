@@ -2,6 +2,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
+
 public class TextFileReader implements DocumentReader {
 
     @Override
@@ -11,7 +12,7 @@ public class TextFileReader implements DocumentReader {
        try{
             content = Files.readString(path);
        }catch(IOException exception){
-           System.out.println("Dosya bulunamadı");
+           System.out.println("Text dosyası bulunamadı");
         }
 
        return new Document(filePath, content ,filePath);

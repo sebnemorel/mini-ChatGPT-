@@ -7,5 +7,8 @@ public class Main {
         System.out.println(textFileReader.read("belgeler/deneme.txt"));
         System.out.println(textFileReader.read("belgeler/kutuphane.txt"));
         System.out.println(textFileReader.read("belgeler/disiplin.txt"));
+
+        DocumentReader pdfReader = new PDFReader();
+        System.out.println(pdfReader.read("belgeler/ornek.pdf"));
     }
 }
